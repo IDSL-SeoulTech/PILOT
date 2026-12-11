@@ -1,0 +1,21 @@
+# Tested reference environments (use separate model environments):
+# pi0.5: Python 3.12.12, LeRobot 0.5.1
+#   baseline commit 2d6259156bd8702c328bd9d91bfb324ade293c85
+#   PyTorch 2.10.0+cu128, Triton 3.6.0, NumPy 2.2.6, Pillow 12.1.1,
+#   h5py 3.16.0, SciPy 1.17.1
+# GR00T N1.7: Python 3.10.20, Isaac-GR00T 0.1.0
+#   baseline commit 95907b265b107e19c9e65d803e4bd32644ce0b5e
+#   PyTorch 2.7.1+cu128, Triton 3.3.1, NumPy 1.26.4, Pillow 12.2.0,
+#   h5py 3.16.0, SciPy 1.15.3
+# LIBERO: 0.1.0, commit 8f1084e3132a39270c3a13ebe37270a43ece2a01
+# Native kernels: CUDA toolkit 12.8 (nvcc 12.8.93), RTX 3090 / SM86
+# State formats: FlatQuant transform v2, FlatQuant capture v2,
+# PILOT calibration summary v1, PILOT action-head state v2
+#
+# LeRobot, Isaac-GR00T, LIBERO, CUDA and model checkpoints are external.
+torch>=2.2
+numpy>=1.24
+pillow>=10
+h5py>=3.10
+scipy>=1.10
+triton>=2.2; platform_system == "Linux"

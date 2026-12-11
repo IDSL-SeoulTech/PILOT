@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PILOT calibration and native build artifacts
+*.py[cod]
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.o
+*.ninja
+.venv/
+checkpoints/
+data/
+runs/
+*.npz
+*.hdf5
+*.zip
+*.tar.gz
+.env.*

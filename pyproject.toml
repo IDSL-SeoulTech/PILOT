@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pilot-vla-ptq"
+version = "0.1.0"
+description = "Post-training quantization for iterative VLA action heads"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "numpy>=1.24",
+  "Pillow>=10",
+  "h5py>=3.10",
+  "scipy>=1.10",
+  "triton>=2.2; platform_system == 'Linux'",
+]
+
+[project.optional-dependencies]
+native = ["ninja"]
+test = ["pytest>=7.4"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "FlatQuant/LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pilot*", "pi05*", "groot*", "kernels*", "FlatQuant*"]
+exclude = ["kernels.third_party*"]
+
+[tool.setuptools.package-data]
+kernels = [
+  "native_gemm_ext/*.cpp",
+  "native_gemm_ext/*.cu",
+  "native_gemm_ext/*.h",
+  "third_party/cutlass/include/**/*",
+  "third_party/cutlass/tools/util/include/**/*",
+]
