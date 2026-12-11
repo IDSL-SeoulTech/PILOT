@@ -60,4 +60,6 @@ The [native kernel test](tests/test_sm86.py) compares the CUDA extension with a 
 
 ## Acknowledgments and license
 
+This research was supported by the MSIT(Ministry of Science and ICT), Korea, under the ITRC(Information Technology Research Center) support program (IITP-2022-RS-2022-00156295) supervised by the IITP(Institute for Information & Communications Technology Planning & Evaluation) and National Research Foundation of Korea(NRF) grant funded by the Korea government(MSIT) (RS-2026-25481790).
+
 The language-backbone implementation builds on [FlatQuant](https://github.com/ruikangliu/FlatQuant). The native GEMMs use [NVIDIA CUTLASS](https://github.com/NVIDIA/cutlass). PILOT is released under the [MIT license](LICENSE). Third-party terms are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
